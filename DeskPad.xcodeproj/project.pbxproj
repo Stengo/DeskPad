@@ -22,6 +22,97 @@
 		6DC044522801877F00281728 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC044512801877F00281728 /* AppDelegate.swift */; };
 		6DC044562801878100281728 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6DC044552801878100281728 /* Assets.xcassets */; };
 		6DC04461280191EB00281728 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC04460280191EB00281728 /* main.swift */; };
+		7A00000000000000000A0004 /* agents.log.logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000A0002 /* agents.log.logger.swift */; };
+		7A00000000000000000A0005 /* agents.log.file_sink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000A0003 /* agents.log.file_sink.swift */; };
+		7A00000000000000000B0006 /* log_format_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000B0005 /* log_format_tests.swift */; };
+		7A00000000000000000C0010 /* capture.virtual_display_filter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0001 /* capture.virtual_display_filter.swift */; };
+		7A00000000000000000C0011 /* capture.stream_configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0002 /* capture.stream_configuration.swift */; };
+		7A00000000000000000C0012 /* capture.stream_output.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0003 /* capture.stream_output.swift */; };
+		7A00000000000000000C0013 /* capture.stream_coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0004 /* capture.stream_coordinator.swift */; };
+		7A00000000000000000C0014 /* stream_configuration_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0005 /* stream_configuration_tests.swift */; };
+		7A00000000000000000C0015 /* stream_output_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0006 /* stream_output_tests.swift */; };
+		7A00000000000000000C0016 /* stream_coordinator_restart_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000C0007 /* stream_coordinator_restart_tests.swift */; };
+		7A00000000000000000D0010 /* render.metal_layer_host_view.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0001 /* render.metal_layer_host_view.swift */; };
+		7A00000000000000000D0011 /* render.iosurface_texture_cache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0002 /* render.iosurface_texture_cache.swift */; };
+		7A00000000000000000D0012 /* render.blit_pipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0003 /* render.blit_pipeline.swift */; };
+		7A00000000000000000D0013 /* render.display_link_pacer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0004 /* render.display_link_pacer.swift */; };
+		7A00000000000000000D0014 /* render.device_loss_recovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0005 /* render.device_loss_recovery.swift */; };
+		7A00000000000000000D0020 /* iosurface_texture_cache_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0006 /* iosurface_texture_cache_tests.swift */; };
+		7A00000000000000000D0021 /* display_link_pacer_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0007 /* display_link_pacer_tests.swift */; };
+		7A00000000000000000D0022 /* device_loss_recovery_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000D0008 /* device_loss_recovery_tests.swift */; };
+		7A00000000000000000E0010 /* capture.virtual_display_factory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000E0001 /* capture.virtual_display_factory.swift */; };
+		7A00000000000000000E0011 /* screen.capture_render_coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000E0002 /* screen.capture_render_coordinator.swift */; };
+		7A00000000000000000E0020 /* coordinator_reconfigure_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000E0003 /* coordinator_reconfigure_tests.swift */; };
+		7A00000000000000000E0021 /* permission_revocation_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000E0004 /* permission_revocation_tests.swift */; };
+		7A00000000000000000F0010 /* screen.permission_probe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0001 /* screen.permission_probe.swift */; };
+		7A00000000000000000F0011 /* screen.permission_watcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0002 /* screen.permission_watcher.swift */; };
+		7A00000000000000000F0012 /* capture.live_stream_handle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0003 /* capture.live_stream_handle.swift */; };
+		7A00000000000000000F0013 /* render.frame_presenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0004 /* render.frame_presenter.swift */; };
+		7A00000000000000000F0020 /* newest_frame_wins_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0005 /* newest_frame_wins_tests.swift */; };
+		7A00000000000000000F0021 /* adaptive_mode_switch_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0006 /* adaptive_mode_switch_tests.swift */; };
+		7A00000000000000000F0022 /* mouse_location_behaviour_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0007 /* mouse_location_behaviour_tests.swift */; };
+		7A00000000000000000F0023 /* idle_gpu_zero_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0008 /* idle_gpu_zero_tests.swift */; };
+		7A00000000000000000F0024 /* interactive_latency_budget_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F0009 /* interactive_latency_budget_tests.swift */; };
+		7A00000000000000000F0025 /* refresh_mismatch_pacing_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F000A /* refresh_mismatch_pacing_tests.swift */; };
+		7A00000000000000000F0026 /* steady_state_latency_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A00000000000000000F000B /* steady_state_latency_tests.swift */; };
+		7B00000000000000000C0301 /* fake_metal_drawable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0201 /* fake_metal_drawable.swift */; };
+		7B00000000000000000C0302 /* frame_presenter_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0202 /* frame_presenter_tests.swift */; };
+		7B00000000000000000C0303 /* blit_pipeline_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0203 /* blit_pipeline_tests.swift */; };
+		7B00000000000000000C0304 /* stream_coordinator_lifecycle_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0204 /* stream_coordinator_lifecycle_tests.swift */; };
+		7B00000000000000000C0305 /* capture_render_coordinator_init_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0205 /* capture_render_coordinator_init_tests.swift */; };
+		7B00000000000000000C0306 /* file_sink_rotation_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0206 /* file_sink_rotation_tests.swift */; };
+		7B00000000000000000C0307 /* iosurface_texture_cache_eviction_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0207 /* iosurface_texture_cache_eviction_tests.swift */; };
+		7B00000000000000000C0308 /* logger_method_coverage_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0208 /* logger_method_coverage_tests.swift */; };
+		7B00000000000000000C0309 /* stream_output_ingest_counter_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C0209 /* stream_output_ingest_counter_tests.swift */; };
+		7B00000000000000000C030A /* app_delegate_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B00000000000000000C020A /* app_delegate_tests.swift */; };
+		7C00000000000000000D0001 /* render.present_stall_watchdog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C00000000000000000D0101 /* render.present_stall_watchdog.swift */; };
+		7C00000000000000000D0002 /* present_stall_watchdog_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C00000000000000000D0102 /* present_stall_watchdog_tests.swift */; };
+		7D00000000000000000E0001 /* selftest.launch_dispatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0101 /* selftest.launch_dispatch.swift */; };
+		7D00000000000000000E0002 /* selftest.readback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0102 /* selftest.readback.swift */; };
+		7D00000000000000000E0003 /* selftest.verdict_writer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0103 /* selftest.verdict_writer.swift */; };
+		7D00000000000000000E0010 /* readback_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0104 /* readback_tests.swift */; };
+		7D00000000000000000E0004 /* selftest.loopback_pattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0105 /* selftest.loopback_pattern.swift */; };
+		7D00000000000000000E0011 /* loopback_pattern_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0106 /* loopback_pattern_tests.swift */; };
+		7D00000000000000000E0005 /* selftest.readback.sampling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0107 /* selftest.readback.sampling.swift */; };
+		7D00000000000000000E0012 /* selftest.presentation_backend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0108 /* selftest.presentation_backend.swift */; };
+		7D00000000000000000E0013 /* subscriber_view_controller_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D00000000000000000E0109 /* subscriber_view_controller_tests.swift */; };
+		7E00000000000000000F0001 /* render.presentation_backend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0101 /* render.presentation_backend.swift */; };
+		7E00000000000000000F0002 /* render.presentation_backend_diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0102 /* render.presentation_backend_diagnostics.swift */; };
+		7E00000000000000000F0003 /* render.metal_backend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0103 /* render.metal_backend.swift */; };
+		7E00000000000000000F0010 /* presentation_backend_protocol_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0110 /* presentation_backend_protocol_tests.swift */; };
+		7E00000000000000000F0011 /* metal_backend_adapter_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0111 /* metal_backend_adapter_tests.swift */; };
+		7E00000000000000000F0201 /* render.avsbdl_host_view.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0301 /* render.avsbdl_host_view.swift */; };
+		7E00000000000000000F0202 /* render.avsbdl_display_immediately_attachment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0302 /* render.avsbdl_display_immediately_attachment.swift */; };
+		7E00000000000000000F0203 /* render.avsbdl_backend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0303 /* render.avsbdl_backend.swift */; };
+		7E00000000000000000F0221 /* render.backend_sample_buffer_relay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0321 /* render.backend_sample_buffer_relay.swift */; };
+		7E00000000000000000F0204 /* render.avsbdl_system_renderer_adapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0304 /* render.avsbdl_system_renderer_adapter.swift */; };
+		7E00000000000000000F0205 /* render.avsbdl_backend_observers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0305 /* render.avsbdl_backend_observers.swift */; };
+		7E00000000000000000F0210 /* avsbdl_host_view_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0310 /* avsbdl_host_view_tests.swift */; };
+		7E00000000000000000F0211 /* avsbdl_display_immediately_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0311 /* avsbdl_display_immediately_tests.swift */; };
+		7E00000000000000000F0212 /* avsbdl_backend_enqueue_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0312 /* avsbdl_backend_enqueue_tests.swift */; };
+		7E00000000000000000F0213 /* avsbdl_backend_readiness_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0313 /* avsbdl_backend_readiness_tests.swift */; };
+		7E00000000000000000F0214 /* avsbdl_backend_status_recovery_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0314 /* avsbdl_backend_status_recovery_tests.swift */; };
+		7E00000000000000000F0215 /* avsbdl_backend_decode_failure_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0315 /* avsbdl_backend_decode_failure_tests.swift */; };
+		7E00000000000000000F0216 /* avsbdl_backend_reconfigure_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0316 /* avsbdl_backend_reconfigure_tests.swift */; };
+		7E00000000000000000F0217 /* avsbdl_backend_presented_count_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0317 /* avsbdl_backend_presented_count_tests.swift */; };
+		7E00000000000000000F0218 /* avsbdl_spy_renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0318 /* avsbdl_spy_renderer.swift */; };
+		7E00000000000000000F0219 /* avsbdl_test_buffers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0319 /* avsbdl_test_buffers.swift */; };
+		7E00000000000000000F0220 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7E00000000000000000F0320 /* AVFoundation.framework */; };
+		7F0000000000000000100001 /* configuration.presentation_backend_key.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100101 /* configuration.presentation_backend_key.swift */; };
+		7F0000000000000000100002 /* configuration.user_defaults.bootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100102 /* configuration.user_defaults.bootstrap.swift */; };
+		7F0000000000000000100003 /* menu.presentation_backend_submenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100103 /* menu.presentation_backend_submenu.swift */; };
+		7F0000000000000000100010 /* presentation_backend_default_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100110 /* presentation_backend_default_tests.swift */; };
+		7F0000000000000000100011 /* presentation_backend_launch_arg_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100111 /* presentation_backend_launch_arg_tests.swift */; };
+		7F0000000000000000100012 /* presentation_backend_invalid_value_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100112 /* presentation_backend_invalid_value_tests.swift */; };
+		7F0000000000000000100013 /* menu_presentation_backend_submenu_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100113 /* menu_presentation_backend_submenu_tests.swift */; };
+		7F0000000000000000100014 /* live_switch_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100114 /* live_switch_tests.swift */; };
+		7F0000000000000000100015 /* adaptive_mode_no_op_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100115 /* adaptive_mode_no_op_tests.swift */; };
+		7F0000000000000000100016 /* selftest_forces_metal_backend_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100116 /* selftest_forces_metal_backend_tests.swift */; };
+		7F0000000000000000100018 /* no_deprecated_avsbdl_api_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100118 /* no_deprecated_avsbdl_api_tests.swift */; };
+		7F0000000000000000100019 /* no_em_dash_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100119 /* no_em_dash_tests.swift */; };
+		7F0000000000000000100017 /* present_stall_watchdog_backend_agnostic_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0000000000000000100117 /* present_stall_watchdog_backend_agnostic_tests.swift */; };
+		7F000000000000000010001A /* avsbdl_energy_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F000000000000000010011A /* avsbdl_energy_tests.swift */; };
+		7F000000000000000010001B /* live_switch_latency_tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F000000000000000010011B /* live_switch_latency_tests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -43,6 +134,99 @@
 		6DC044552801878100281728 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		6DC0445A2801878100281728 /* DeskPad.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeskPad.entitlements; sourceTree = "<group>"; };
 		6DC04460280191EB00281728 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		7A00000000000000000A0002 /* agents.log.logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agents.log.logger.swift; sourceTree = "<group>"; };
+		7A00000000000000000A0003 /* agents.log.file_sink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = agents.log.file_sink.swift; sourceTree = "<group>"; };
+		7A00000000000000000B0002 /* DeskPadTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DeskPadTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A00000000000000000B0005 /* log_format_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = log_format_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0001 /* capture.virtual_display_filter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture.virtual_display_filter.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0002 /* capture.stream_configuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture.stream_configuration.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0003 /* capture.stream_output.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture.stream_output.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0004 /* capture.stream_coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture.stream_coordinator.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0005 /* stream_configuration_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = stream_configuration_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0006 /* stream_output_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = stream_output_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000C0007 /* stream_coordinator_restart_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = stream_coordinator_restart_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0001 /* render.metal_layer_host_view.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.metal_layer_host_view.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0002 /* render.iosurface_texture_cache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.iosurface_texture_cache.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0003 /* render.blit_pipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.blit_pipeline.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0004 /* render.display_link_pacer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.display_link_pacer.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0005 /* render.device_loss_recovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.device_loss_recovery.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0006 /* iosurface_texture_cache_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iosurface_texture_cache_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0007 /* display_link_pacer_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = display_link_pacer_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000D0008 /* device_loss_recovery_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = device_loss_recovery_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000E0001 /* capture.virtual_display_factory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture.virtual_display_factory.swift; sourceTree = "<group>"; };
+		7A00000000000000000E0002 /* screen.capture_render_coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = screen.capture_render_coordinator.swift; sourceTree = "<group>"; };
+		7A00000000000000000E0003 /* coordinator_reconfigure_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = coordinator_reconfigure_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000E0004 /* permission_revocation_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = permission_revocation_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0001 /* screen.permission_probe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = screen.permission_probe.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0002 /* screen.permission_watcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = screen.permission_watcher.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0003 /* capture.live_stream_handle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture.live_stream_handle.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0004 /* render.frame_presenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.frame_presenter.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0005 /* newest_frame_wins_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = newest_frame_wins_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0006 /* adaptive_mode_switch_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adaptive_mode_switch_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0007 /* mouse_location_behaviour_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mouse_location_behaviour_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0008 /* idle_gpu_zero_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = idle_gpu_zero_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F0009 /* interactive_latency_budget_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = interactive_latency_budget_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F000A /* refresh_mismatch_pacing_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = refresh_mismatch_pacing_tests.swift; sourceTree = "<group>"; };
+		7A00000000000000000F000B /* steady_state_latency_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = steady_state_latency_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0201 /* fake_metal_drawable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = fake_metal_drawable.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0202 /* frame_presenter_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = frame_presenter_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0203 /* blit_pipeline_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = blit_pipeline_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0204 /* stream_coordinator_lifecycle_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = stream_coordinator_lifecycle_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0205 /* capture_render_coordinator_init_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture_render_coordinator_init_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0206 /* file_sink_rotation_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = file_sink_rotation_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0207 /* iosurface_texture_cache_eviction_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iosurface_texture_cache_eviction_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0208 /* logger_method_coverage_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = logger_method_coverage_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C0209 /* stream_output_ingest_counter_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = stream_output_ingest_counter_tests.swift; sourceTree = "<group>"; };
+		7B00000000000000000C020A /* app_delegate_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = app_delegate_tests.swift; sourceTree = "<group>"; };
+		7C00000000000000000D0101 /* render.present_stall_watchdog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.present_stall_watchdog.swift; sourceTree = "<group>"; };
+		7C00000000000000000D0102 /* present_stall_watchdog_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = present_stall_watchdog_tests.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0101 /* selftest.launch_dispatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest.launch_dispatch.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0102 /* selftest.readback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest.readback.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0103 /* selftest.verdict_writer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest.verdict_writer.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0104 /* readback_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = readback_tests.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0105 /* selftest.loopback_pattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest.loopback_pattern.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0106 /* loopback_pattern_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = loopback_pattern_tests.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0107 /* selftest.readback.sampling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest.readback.sampling.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0108 /* selftest.presentation_backend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest.presentation_backend.swift; sourceTree = "<group>"; };
+		7D00000000000000000E0109 /* subscriber_view_controller_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = subscriber_view_controller_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0101 /* render.presentation_backend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.presentation_backend.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0102 /* render.presentation_backend_diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.presentation_backend_diagnostics.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0103 /* render.metal_backend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.metal_backend.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0110 /* presentation_backend_protocol_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = presentation_backend_protocol_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0111 /* metal_backend_adapter_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = metal_backend_adapter_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0301 /* render.avsbdl_host_view.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.avsbdl_host_view.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0302 /* render.avsbdl_display_immediately_attachment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.avsbdl_display_immediately_attachment.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0303 /* render.avsbdl_backend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.avsbdl_backend.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0321 /* render.backend_sample_buffer_relay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.backend_sample_buffer_relay.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0304 /* render.avsbdl_system_renderer_adapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.avsbdl_system_renderer_adapter.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0305 /* render.avsbdl_backend_observers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = render.avsbdl_backend_observers.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0310 /* avsbdl_host_view_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_host_view_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0311 /* avsbdl_display_immediately_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_display_immediately_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0312 /* avsbdl_backend_enqueue_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_backend_enqueue_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0313 /* avsbdl_backend_readiness_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_backend_readiness_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0314 /* avsbdl_backend_status_recovery_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_backend_status_recovery_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0315 /* avsbdl_backend_decode_failure_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_backend_decode_failure_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0316 /* avsbdl_backend_reconfigure_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_backend_reconfigure_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0317 /* avsbdl_backend_presented_count_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_backend_presented_count_tests.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0318 /* avsbdl_spy_renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_spy_renderer.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0319 /* avsbdl_test_buffers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_test_buffers.swift; sourceTree = "<group>"; };
+		7E00000000000000000F0320 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		7F0000000000000000100101 /* configuration.presentation_backend_key.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = configuration.presentation_backend_key.swift; sourceTree = "<group>"; };
+		7F0000000000000000100102 /* configuration.user_defaults.bootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = configuration.user_defaults.bootstrap.swift; sourceTree = "<group>"; };
+		7F0000000000000000100103 /* menu.presentation_backend_submenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = menu.presentation_backend_submenu.swift; sourceTree = "<group>"; };
+		7F0000000000000000100110 /* presentation_backend_default_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = presentation_backend_default_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100111 /* presentation_backend_launch_arg_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = presentation_backend_launch_arg_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100112 /* presentation_backend_invalid_value_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = presentation_backend_invalid_value_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100113 /* menu_presentation_backend_submenu_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = menu_presentation_backend_submenu_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100114 /* live_switch_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = live_switch_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100115 /* adaptive_mode_no_op_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adaptive_mode_no_op_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100116 /* selftest_forces_metal_backend_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = selftest_forces_metal_backend_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100118 /* no_deprecated_avsbdl_api_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = no_deprecated_avsbdl_api_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100119 /* no_em_dash_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = no_em_dash_tests.swift; sourceTree = "<group>"; };
+		7F0000000000000000100302 /* Compliance */ = {isa = PBXGroup; children = (7F0000000000000000100118 /* no_deprecated_avsbdl_api_tests.swift */, 7F0000000000000000100119 /* no_em_dash_tests.swift */); path = Compliance; sourceTree = "<group>"; };
+		7F0000000000000000100117 /* present_stall_watchdog_backend_agnostic_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = present_stall_watchdog_backend_agnostic_tests.swift; sourceTree = "<group>"; };
+		7F000000000000000010011A /* avsbdl_energy_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = avsbdl_energy_tests.swift; sourceTree = "<group>"; };
+		7F000000000000000010011B /* live_switch_latency_tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = live_switch_latency_tests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +235,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				6D2F1482280C1F9200A3A2E5 /* ReSwift in Frameworks */,
+				7E00000000000000000F0220 /* AVFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7A00000000000000000B0008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,14 +257,70 @@
 				6D2F1489280C20D000A3A2E5 /* Store.swift */,
 				6D68E1AD287ABB6F00CD574A /* ScreenConfiguration */,
 				6D41B09D2879FA87007CEB2F /* MouseLocation */,
+				7A00000000000000000C0008 /* Capture */,
+				7A00000000000000000D0009 /* Render */,
+				7F0000000000000000100200 /* Configuration */,
 			);
 			path = Backend;
+			sourceTree = "<group>";
+		};
+		7F0000000000000000100200 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				7F0000000000000000100101 /* configuration.presentation_backend_key.swift */,
+				7F0000000000000000100102 /* configuration.user_defaults.bootstrap.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		7F0000000000000000100201 /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				7F0000000000000000100103 /* menu.presentation_backend_submenu.swift */,
+			);
+			path = Menu;
+			sourceTree = "<group>";
+		};
+		7F0000000000000000100202 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				7F0000000000000000100110 /* presentation_backend_default_tests.swift */,
+				7F0000000000000000100111 /* presentation_backend_launch_arg_tests.swift */,
+				7F0000000000000000100112 /* presentation_backend_invalid_value_tests.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000C0008 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000C0001 /* capture.virtual_display_filter.swift */,
+				7A00000000000000000C0002 /* capture.stream_configuration.swift */,
+				7A00000000000000000C0003 /* capture.stream_output.swift */,
+				7A00000000000000000C0004 /* capture.stream_coordinator.swift */,
+				7A00000000000000000E0001 /* capture.virtual_display_factory.swift */,
+				7A00000000000000000F0003 /* capture.live_stream_handle.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000C0009 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000C0005 /* stream_configuration_tests.swift */,
+				7A00000000000000000C0006 /* stream_output_tests.swift */,
+				7A00000000000000000C0007 /* stream_coordinator_restart_tests.swift */,
+				7B00000000000000000C0204 /* stream_coordinator_lifecycle_tests.swift */,
+				7B00000000000000000C0209 /* stream_output_ingest_counter_tests.swift */,
+			);
+			path = Capture;
 			sourceTree = "<group>";
 		};
 		6D2F1484280C202700A3A2E5 /* Frontend */ = {
 			isa = PBXGroup;
 			children = (
 				6D41B0A22879FB88007CEB2F /* Screen */,
+				7F0000000000000000100201 /* Menu */,
 			);
 			path = Frontend;
 			sourceTree = "<group>";
@@ -91,8 +339,97 @@
 			children = (
 				6D2F148D280C211E00A3A2E5 /* ScreenViewController.swift */,
 				6D41B0A32879FBA8007CEB2F /* ScreenViewData.swift */,
+				7A00000000000000000D0001 /* render.metal_layer_host_view.swift */,
+				7E00000000000000000F0301 /* render.avsbdl_host_view.swift */,
+				7A00000000000000000E0002 /* screen.capture_render_coordinator.swift */,
+				7A00000000000000000F0001 /* screen.permission_probe.swift */,
+				7A00000000000000000F0002 /* screen.permission_watcher.swift */,
+				7D00000000000000000E0201 /* SelfTest */,
 			);
 			path = Screen;
+			sourceTree = "<group>";
+		};
+		7D00000000000000000E0201 /* SelfTest */ = {
+			isa = PBXGroup;
+			children = (
+				7D00000000000000000E0101 /* selftest.launch_dispatch.swift */,
+				7D00000000000000000E0102 /* selftest.readback.swift */,
+				7D00000000000000000E0103 /* selftest.verdict_writer.swift */,
+				7D00000000000000000E0105 /* selftest.loopback_pattern.swift */,
+				7D00000000000000000E0107 /* selftest.readback.sampling.swift */,
+				7D00000000000000000E0108 /* selftest.presentation_backend.swift */,
+			);
+			path = SelfTest;
+			sourceTree = "<group>";
+		};
+		7D00000000000000000E0202 /* SelfTest */ = {
+			isa = PBXGroup;
+			children = (
+				7D00000000000000000E0104 /* readback_tests.swift */,
+				7D00000000000000000E0106 /* loopback_pattern_tests.swift */,
+				7F0000000000000000100116 /* selftest_forces_metal_backend_tests.swift */,
+			);
+			path = SelfTest;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000D0009 /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000D0002 /* render.iosurface_texture_cache.swift */,
+				7A00000000000000000D0003 /* render.blit_pipeline.swift */,
+				7A00000000000000000D0004 /* render.display_link_pacer.swift */,
+				7A00000000000000000D0005 /* render.device_loss_recovery.swift */,
+				7A00000000000000000F0004 /* render.frame_presenter.swift */,
+				7C00000000000000000D0101 /* render.present_stall_watchdog.swift */,
+				7E00000000000000000F0101 /* render.presentation_backend.swift */,
+				7E00000000000000000F0102 /* render.presentation_backend_diagnostics.swift */,
+				7E00000000000000000F0103 /* render.metal_backend.swift */,
+				7E00000000000000000F0302 /* render.avsbdl_display_immediately_attachment.swift */,
+				7E00000000000000000F0303 /* render.avsbdl_backend.swift */,
+				7E00000000000000000F0321 /* render.backend_sample_buffer_relay.swift */,
+				7E00000000000000000F0304 /* render.avsbdl_system_renderer_adapter.swift */,
+				7E00000000000000000F0305 /* render.avsbdl_backend_observers.swift */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000D000A /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000D0006 /* iosurface_texture_cache_tests.swift */,
+				7A00000000000000000D0007 /* display_link_pacer_tests.swift */,
+				7A00000000000000000D0008 /* device_loss_recovery_tests.swift */,
+				7A00000000000000000F0005 /* newest_frame_wins_tests.swift */,
+				7B00000000000000000C0202 /* frame_presenter_tests.swift */,
+				7B00000000000000000C0203 /* blit_pipeline_tests.swift */,
+				7B00000000000000000C0207 /* iosurface_texture_cache_eviction_tests.swift */,
+				7C00000000000000000D0102 /* present_stall_watchdog_tests.swift */,
+				7E00000000000000000F0110 /* presentation_backend_protocol_tests.swift */,
+				7E00000000000000000F0111 /* metal_backend_adapter_tests.swift */,
+				7E00000000000000000F0311 /* avsbdl_display_immediately_tests.swift */,
+				7E00000000000000000F0312 /* avsbdl_backend_enqueue_tests.swift */,
+				7E00000000000000000F0313 /* avsbdl_backend_readiness_tests.swift */,
+				7E00000000000000000F0314 /* avsbdl_backend_status_recovery_tests.swift */,
+				7E00000000000000000F0315 /* avsbdl_backend_decode_failure_tests.swift */,
+				7E00000000000000000F0316 /* avsbdl_backend_reconfigure_tests.swift */,
+				7E00000000000000000F0317 /* avsbdl_backend_presented_count_tests.swift */,
+				7E00000000000000000F0318 /* avsbdl_spy_renderer.swift */,
+				7E00000000000000000F0319 /* avsbdl_test_buffers.swift */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000F000C /* Performance */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000F0008 /* idle_gpu_zero_tests.swift */,
+				7A00000000000000000F0009 /* interactive_latency_budget_tests.swift */,
+				7A00000000000000000F000A /* refresh_mismatch_pacing_tests.swift */,
+				7A00000000000000000F000B /* steady_state_latency_tests.swift */,
+				7F000000000000000010011A /* avsbdl_energy_tests.swift */,
+				7F000000000000000010011B /* live_switch_latency_tests.swift */,
+			);
+			path = Performance;
 			sourceTree = "<group>";
 		};
 		6D68E1AD287ABB6F00CD574A /* ScreenConfiguration */ = {
@@ -116,6 +453,7 @@
 			isa = PBXGroup;
 			children = (
 				6DC044502801877F00281728 /* DeskPad */,
+				7A00000000000000000B0003 /* DeskPadTests */,
 				6DC0444F2801877F00281728 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -124,8 +462,79 @@
 			isa = PBXGroup;
 			children = (
 				6DC0444E2801877F00281728 /* DeskPad.app */,
+				7A00000000000000000B0002 /* DeskPadTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000A0001 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000A0002 /* agents.log.logger.swift */,
+				7A00000000000000000A0003 /* agents.log.file_sink.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000B0003 /* DeskPadTests */ = {
+			isa = PBXGroup;
+			children = (
+				7B00000000000000000C0211 /* Support */,
+				7A00000000000000000B0004 /* Logging */,
+				7A00000000000000000C0009 /* Capture */,
+				7A00000000000000000D000A /* Render */,
+				7B00000000000000000C0210 /* Frontend */,
+				7A00000000000000000E0005 /* Integration */,
+				7A00000000000000000F000C /* Performance */,
+				7D00000000000000000E0202 /* SelfTest */,
+				7F0000000000000000100202 /* Configuration */,
+				7F0000000000000000100302 /* Compliance */,
+			);
+			path = DeskPadTests;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000E0005 /* Integration */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000E0003 /* coordinator_reconfigure_tests.swift */,
+				7A00000000000000000E0004 /* permission_revocation_tests.swift */,
+				7A00000000000000000F0006 /* adaptive_mode_switch_tests.swift */,
+				7A00000000000000000F0007 /* mouse_location_behaviour_tests.swift */,
+				7F0000000000000000100114 /* live_switch_tests.swift */,
+				7F0000000000000000100115 /* adaptive_mode_no_op_tests.swift */,
+				7F0000000000000000100117 /* present_stall_watchdog_backend_agnostic_tests.swift */,
+			);
+			path = Integration;
+			sourceTree = "<group>";
+		};
+		7A00000000000000000B0004 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				7A00000000000000000B0005 /* log_format_tests.swift */,
+				7B00000000000000000C0206 /* file_sink_rotation_tests.swift */,
+				7B00000000000000000C0208 /* logger_method_coverage_tests.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		7B00000000000000000C0210 /* Frontend */ = {
+			isa = PBXGroup;
+			children = (
+				7B00000000000000000C0205 /* capture_render_coordinator_init_tests.swift */,
+				7B00000000000000000C020A /* app_delegate_tests.swift */,
+				7D00000000000000000E0109 /* subscriber_view_controller_tests.swift */,
+				7E00000000000000000F0310 /* avsbdl_host_view_tests.swift */,
+				7F0000000000000000100113 /* menu_presentation_backend_submenu_tests.swift */,
+			);
+			path = Frontend;
+			sourceTree = "<group>";
+		};
+		7B00000000000000000C0211 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				7B00000000000000000C0201 /* fake_metal_drawable.swift */,
+			);
+			path = Support;
 			sourceTree = "<group>";
 		};
 		6DC044502801877F00281728 /* DeskPad */ = {
@@ -136,6 +545,7 @@
 				6DC044512801877F00281728 /* AppDelegate.swift */,
 				6D2F1483280C201B00A3A2E5 /* Backend */,
 				6D2F1484280C202700A3A2E5 /* Frontend */,
+				7A00000000000000000A0001 /* Logging */,
 				6D68E1B0287ABDAB00CD574A /* Helpers */,
 				6D36BEBA2801A40600EAB869 /* DeskPad-Bridging-Header.h */,
 				6D36BEB92801A39200EAB869 /* CGVirtualDisplayPrivate.h */,
@@ -169,6 +579,24 @@
 			productReference = 6DC0444E2801877F00281728 /* DeskPad.app */;
 			productType = "com.apple.product-type.application";
 		};
+		7A00000000000000000B0001 /* DeskPadTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A00000000000000000B000A /* Build configuration list for PBXNativeTarget "DeskPadTests" */;
+			buildPhases = (
+				7A00000000000000000B0007 /* Sources */,
+				7A00000000000000000B0008 /* Frameworks */,
+				7A00000000000000000B0009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7A00000000000000000B000D /* PBXTargetDependency */,
+			);
+			name = DeskPadTests;
+			productName = DeskPadTests;
+			productReference = 7A00000000000000000B0002 /* DeskPadTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -181,6 +609,10 @@
 				TargetAttributes = {
 					6DC0444D2801877F00281728 = {
 						CreatedOnToolsVersion = 13.2.1;
+					};
+					7A00000000000000000B0001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 6DC0444D2801877F00281728;
 					};
 				};
 			};
@@ -201,6 +633,7 @@
 			projectRoot = "";
 			targets = (
 				6DC0444D2801877F00281728 /* DeskPad */,
+				7A00000000000000000B0001 /* DeskPadTests */,
 			);
 		};
 /* End PBXProject section */
@@ -214,7 +647,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7A00000000000000000B0009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXContainerItemProxy section */
+		7A00000000000000000B000E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DC044462801877F00281728 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DC0444D2801877F00281728;
+			remoteInfo = DeskPad;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		7A00000000000000000B000D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DC0444D2801877F00281728 /* DeskPad */;
+			targetProxy = 7A00000000000000000B000E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXShellScriptBuildPhase section */
 		6D2F147F280C1C1400A3A2E5 /* Run SwiftFormat */ = {
@@ -255,6 +713,103 @@
 				6D2F148E280C211E00A3A2E5 /* ScreenViewController.swift in Sources */,
 				6DC044522801877F00281728 /* AppDelegate.swift in Sources */,
 				6DC04461280191EB00281728 /* main.swift in Sources */,
+				7A00000000000000000A0004 /* agents.log.logger.swift in Sources */,
+				7A00000000000000000A0005 /* agents.log.file_sink.swift in Sources */,
+				7A00000000000000000C0010 /* capture.virtual_display_filter.swift in Sources */,
+				7A00000000000000000C0011 /* capture.stream_configuration.swift in Sources */,
+				7A00000000000000000C0012 /* capture.stream_output.swift in Sources */,
+				7A00000000000000000C0013 /* capture.stream_coordinator.swift in Sources */,
+				7A00000000000000000D0010 /* render.metal_layer_host_view.swift in Sources */,
+				7A00000000000000000D0011 /* render.iosurface_texture_cache.swift in Sources */,
+				7A00000000000000000D0012 /* render.blit_pipeline.swift in Sources */,
+				7A00000000000000000D0013 /* render.display_link_pacer.swift in Sources */,
+				7A00000000000000000D0014 /* render.device_loss_recovery.swift in Sources */,
+				7A00000000000000000E0010 /* capture.virtual_display_factory.swift in Sources */,
+				7A00000000000000000E0011 /* screen.capture_render_coordinator.swift in Sources */,
+				7A00000000000000000F0010 /* screen.permission_probe.swift in Sources */,
+				7A00000000000000000F0011 /* screen.permission_watcher.swift in Sources */,
+				7A00000000000000000F0012 /* capture.live_stream_handle.swift in Sources */,
+				7A00000000000000000F0013 /* render.frame_presenter.swift in Sources */,
+				7C00000000000000000D0001 /* render.present_stall_watchdog.swift in Sources */,
+				7D00000000000000000E0001 /* selftest.launch_dispatch.swift in Sources */,
+				7D00000000000000000E0002 /* selftest.readback.swift in Sources */,
+				7D00000000000000000E0003 /* selftest.verdict_writer.swift in Sources */,
+				7D00000000000000000E0004 /* selftest.loopback_pattern.swift in Sources */,
+				7D00000000000000000E0005 /* selftest.readback.sampling.swift in Sources */,
+				7D00000000000000000E0012 /* selftest.presentation_backend.swift in Sources */,
+				7E00000000000000000F0001 /* render.presentation_backend.swift in Sources */,
+				7E00000000000000000F0002 /* render.presentation_backend_diagnostics.swift in Sources */,
+				7E00000000000000000F0003 /* render.metal_backend.swift in Sources */,
+				7E00000000000000000F0201 /* render.avsbdl_host_view.swift in Sources */,
+				7E00000000000000000F0202 /* render.avsbdl_display_immediately_attachment.swift in Sources */,
+				7E00000000000000000F0203 /* render.avsbdl_backend.swift in Sources */,
+				7E00000000000000000F0221 /* render.backend_sample_buffer_relay.swift in Sources */,
+				7E00000000000000000F0204 /* render.avsbdl_system_renderer_adapter.swift in Sources */,
+				7E00000000000000000F0205 /* render.avsbdl_backend_observers.swift in Sources */,
+				7F0000000000000000100001 /* configuration.presentation_backend_key.swift in Sources */,
+				7F0000000000000000100002 /* configuration.user_defaults.bootstrap.swift in Sources */,
+				7F0000000000000000100003 /* menu.presentation_backend_submenu.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7A00000000000000000B0007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A00000000000000000B0006 /* log_format_tests.swift in Sources */,
+				7A00000000000000000C0014 /* stream_configuration_tests.swift in Sources */,
+				7A00000000000000000C0015 /* stream_output_tests.swift in Sources */,
+				7A00000000000000000C0016 /* stream_coordinator_restart_tests.swift in Sources */,
+				7A00000000000000000D0020 /* iosurface_texture_cache_tests.swift in Sources */,
+				7A00000000000000000D0021 /* display_link_pacer_tests.swift in Sources */,
+				7A00000000000000000D0022 /* device_loss_recovery_tests.swift in Sources */,
+				7A00000000000000000E0020 /* coordinator_reconfigure_tests.swift in Sources */,
+				7A00000000000000000E0021 /* permission_revocation_tests.swift in Sources */,
+				7A00000000000000000F0020 /* newest_frame_wins_tests.swift in Sources */,
+				7A00000000000000000F0021 /* adaptive_mode_switch_tests.swift in Sources */,
+				7A00000000000000000F0022 /* mouse_location_behaviour_tests.swift in Sources */,
+				7A00000000000000000F0023 /* idle_gpu_zero_tests.swift in Sources */,
+				7A00000000000000000F0024 /* interactive_latency_budget_tests.swift in Sources */,
+				7A00000000000000000F0025 /* refresh_mismatch_pacing_tests.swift in Sources */,
+				7A00000000000000000F0026 /* steady_state_latency_tests.swift in Sources */,
+				7B00000000000000000C0301 /* fake_metal_drawable.swift in Sources */,
+				7B00000000000000000C0302 /* frame_presenter_tests.swift in Sources */,
+				7B00000000000000000C0303 /* blit_pipeline_tests.swift in Sources */,
+				7B00000000000000000C0304 /* stream_coordinator_lifecycle_tests.swift in Sources */,
+				7B00000000000000000C0305 /* capture_render_coordinator_init_tests.swift in Sources */,
+				7B00000000000000000C0306 /* file_sink_rotation_tests.swift in Sources */,
+				7B00000000000000000C0307 /* iosurface_texture_cache_eviction_tests.swift in Sources */,
+				7B00000000000000000C0308 /* logger_method_coverage_tests.swift in Sources */,
+				7B00000000000000000C0309 /* stream_output_ingest_counter_tests.swift in Sources */,
+				7B00000000000000000C030A /* app_delegate_tests.swift in Sources */,
+				7C00000000000000000D0002 /* present_stall_watchdog_tests.swift in Sources */,
+				7D00000000000000000E0010 /* readback_tests.swift in Sources */,
+				7D00000000000000000E0011 /* loopback_pattern_tests.swift in Sources */,
+				7D00000000000000000E0013 /* subscriber_view_controller_tests.swift in Sources */,
+				7E00000000000000000F0010 /* presentation_backend_protocol_tests.swift in Sources */,
+				7E00000000000000000F0011 /* metal_backend_adapter_tests.swift in Sources */,
+				7E00000000000000000F0210 /* avsbdl_host_view_tests.swift in Sources */,
+				7E00000000000000000F0211 /* avsbdl_display_immediately_tests.swift in Sources */,
+				7E00000000000000000F0212 /* avsbdl_backend_enqueue_tests.swift in Sources */,
+				7E00000000000000000F0213 /* avsbdl_backend_readiness_tests.swift in Sources */,
+				7E00000000000000000F0214 /* avsbdl_backend_status_recovery_tests.swift in Sources */,
+				7E00000000000000000F0215 /* avsbdl_backend_decode_failure_tests.swift in Sources */,
+				7E00000000000000000F0216 /* avsbdl_backend_reconfigure_tests.swift in Sources */,
+				7E00000000000000000F0217 /* avsbdl_backend_presented_count_tests.swift in Sources */,
+				7E00000000000000000F0218 /* avsbdl_spy_renderer.swift in Sources */,
+				7E00000000000000000F0219 /* avsbdl_test_buffers.swift in Sources */,
+				7F0000000000000000100010 /* presentation_backend_default_tests.swift in Sources */,
+				7F0000000000000000100011 /* presentation_backend_launch_arg_tests.swift in Sources */,
+				7F0000000000000000100012 /* presentation_backend_invalid_value_tests.swift in Sources */,
+				7F0000000000000000100013 /* menu_presentation_backend_submenu_tests.swift in Sources */,
+				7F0000000000000000100014 /* live_switch_tests.swift in Sources */,
+				7F0000000000000000100015 /* adaptive_mode_no_op_tests.swift in Sources */,
+				7F0000000000000000100016 /* selftest_forces_metal_backend_tests.swift in Sources */,
+				7F0000000000000000100018 /* no_deprecated_avsbdl_api_tests.swift in Sources */,
+				7F0000000000000000100019 /* no_em_dash_tests.swift in Sources */,
+				7F0000000000000000100017 /* present_stall_watchdog_backend_agnostic_tests.swift in Sources */,
+				7F000000000000000010001A /* avsbdl_energy_tests.swift in Sources */,
+				7F000000000000000010001B /* live_switch_latency_tests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -312,7 +867,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -368,7 +923,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
@@ -392,6 +947,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSScreenCaptureUsageDescription = "DeskPad mirrors a virtual display into the app window using ScreenCaptureKit.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -400,7 +956,8 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.stengo.DeskPad;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -418,6 +975,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSScreenCaptureUsageDescription = "DeskPad mirrors a virtual display into the app window using ScreenCaptureKit.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -426,7 +984,46 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.stengo.DeskPad;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		7A00000000000000000B000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TYPC962S4N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stengo.DeskPadTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DeskPad.app/Contents/MacOS/DeskPad";
+			};
+			name = Debug;
+		};
+		7A00000000000000000B000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TYPC962S4N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stengo.DeskPadTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DeskPad.app/Contents/MacOS/DeskPad";
 			};
 			name = Release;
 		};
@@ -447,6 +1044,15 @@
 			buildConfigurations = (
 				6DC0445E2801878100281728 /* Debug */,
 				6DC0445F2801878100281728 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A00000000000000000B000A /* Build configuration list for PBXNativeTarget "DeskPadTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A00000000000000000B000B /* Debug */,
+				7A00000000000000000B000C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

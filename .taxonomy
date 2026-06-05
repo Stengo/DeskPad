@@ -1,0 +1,17 @@
+# DeskPad Taxonomy
+
+## Rendering & Presentation
+
+**present stall**: A condition detected by the Layer 1 watchdog when the rendering pipeline has ingested new frames from ScreenCaptureKit but has not advanced the presenter's frame count for three seconds, indicating a drawable-starvation failure class. Logs the literal prefix `present stall: ingested=N presented=M elapsed=S` at warning level through the structured logger so CI and agents can grep the on-disk log for regressions without human eyes.
+
+**PresentationBackend**: The `@MainActor` protocol seam introduced by CR-0002 that the capture-render coordinator talks to instead of a concrete renderer. Defines `hostView`, `presentedFrameCount`, `diagnostics`, `configure(displaySize:scaleFactor:)`, `enqueue(_:)`, and `teardown()`. Two production conformances exist: `MetalBackend` (CR-0001 path adapted to the protocol) and `AVSBDLBackend`. The coordinator never branches on which backend is active; everything backend-specific lives behind the protocol.
+
+**MetalBackend**: The default `PresentationBackend` conformance that wraps the CR-0001 `CAMetalLayer`-plus-`CAMetalDisplayLink` pipeline (`ScreenCaptureKit` capture, `IOSurface` zero-copy hand-off, blit pipeline, frame presenter, dirty-bit gate, newest-frame-wins drop policy). Optimised for lowest latency and supports the adaptive low-latency mode. Used by the rendering self-test unconditionally because Layer 2 and Layer 3 require texture read-back.
+
+**AVSBDLBackend**: The opt-in `PresentationBackend` conformance that drives an `AVSampleBufferDisplayLayer` through its modern `sampleBufferRenderer` (`AVSampleBufferVideoRenderer`). Every enqueued `CMSampleBuffer` carries `kCMSampleAttachmentKey_DisplayImmediately = kCFBooleanTrue`; readiness is gated on `isReadyForMoreMediaData` with rate-limited drop logging; status KVO and the `DidFailToDecode` / `RequiresFlushToResumeDecoding` notifications all trigger a `flushWithRemovalOfDisplayedImage:` recovery. The deprecated layer-level methods (`enqueueSampleBuffer:`, `flush`, `flushAndRemoveImage`, `status`, `error`, `timebase`, `readyForMoreMediaData`, `requiresFlushToResumeDecoding`) are never used; a Compliance grep guard enforces this. The adaptive low-latency mode is not applicable while this backend is active.
+
+**PresentationBackendDiagnostics**: A `Sendable` value type that every `PresentationBackend` exposes via its `diagnostics` property. Carries the backend `identifier` (`"metal"` or `"avsbdl"`), `latencyModeApplicable` (whether the adaptive mode controller's latency-mode request is honoured), `lastErrorDescription`, and `droppedFrameCount`. Lets the coordinator, adaptive mode controller, and present-stall watchdog reason about backend state without knowing which conformance is active.
+
+## Self-Test & Diagnostics
+
+**self-test mode**: A launch routing flag `--self-test` parsed in `main.swift` that bypasses the normal window construction and instead runs a three-layer autonomous rendering diagnostic: Layer 2 reads back the presented drawable's texture and asserts per-channel mean and variance statistics (catching the white-window failure class), and Layer 3 renders a known test pattern on the virtual display and asserts captured and presented pixel values match at sample points. Exit code 0 indicates PASS; non-zero indicates FAIL with a reason string greppable by agents and CI runners.
