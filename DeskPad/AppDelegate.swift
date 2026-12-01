@@ -18,8 +18,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         window.isMovableByWindowBackground = true
         window.titleVisibility = .hidden
         window.backgroundColor = .white
-        window.contentMinSize = CGSize(width: 400, height: 300)
-        window.contentMaxSize = CGSize(width: 5120, height: 2160)
+        window.contentMinSize = CGSize(width: 300, height: 300)
+        window.contentMaxSize = CGSize(width: 5120, height: 5120)
         window.styleMask.insert(.resizable)
         window.collectionBehavior.insert(.fullScreenNone)
 
