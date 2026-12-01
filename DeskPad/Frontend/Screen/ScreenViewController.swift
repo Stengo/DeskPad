@@ -24,9 +24,9 @@ class ScreenViewController: SubscriberViewController<ScreenViewData>, NSWindowDe
         let descriptor = CGVirtualDisplayDescriptor()
         descriptor.setDispatchQueue(DispatchQueue.main)
         descriptor.name = "DeskPad Display"
-        descriptor.maxPixelsWide = 5120
-        descriptor.maxPixelsHigh = 5120
-        descriptor.sizeInMillimeters = CGSize(width: 1600, height: 1000)
+        descriptor.maxPixelsWide = 1080
+        descriptor.maxPixelsHigh = 1920
+        descriptor.sizeInMillimeters = CGSize(width: 1000, height: 1600)
         descriptor.productID = 0x1234
         descriptor.vendorID = 0x3456
         descriptor.serialNum = 0x0001
@@ -38,36 +38,7 @@ class ScreenViewController: SubscriberViewController<ScreenViewData>, NSWindowDe
         let settings = CGVirtualDisplaySettings()
         settings.hiDPI = 1
         settings.modes = [
-            // 32:9
-            CGVirtualDisplayMode(width: 5120, height: 1440, refreshRate: 60),
-            // 21:9 (239:100, 12:5)
-            CGVirtualDisplayMode(width: 5120, height: 2160, refreshRate: 60),
-            CGVirtualDisplayMode(width: 3840, height: 1600, refreshRate: 60),
-            CGVirtualDisplayMode(width: 3440, height: 1440, refreshRate: 60),
-            // 16:9
-            CGVirtualDisplayMode(width: 3840, height: 2160, refreshRate: 60),
-            CGVirtualDisplayMode(width: 2560, height: 1440, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1920, height: 1080, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1600, height: 900, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1366, height: 768, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1280, height: 720, refreshRate: 60),
-            // 16:10
-            CGVirtualDisplayMode(width: 2560, height: 1600, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1920, height: 1200, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1680, height: 1050, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1440, height: 900, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1280, height: 800, refreshRate: 60),
-            // 9:16 (portrait)
-            CGVirtualDisplayMode(width: 2160, height: 3840, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1440, height: 2560, refreshRate: 60),
             CGVirtualDisplayMode(width: 1080, height: 1920, refreshRate: 60),
-            CGVirtualDisplayMode(width: 900, height: 1600, refreshRate: 60),
-            CGVirtualDisplayMode(width: 720, height: 1280, refreshRate: 60),
-            // 10:16 (portrait)
-            CGVirtualDisplayMode(width: 1600, height: 2560, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1200, height: 1920, refreshRate: 60),
-            CGVirtualDisplayMode(width: 1050, height: 1680, refreshRate: 60),
-            CGVirtualDisplayMode(width: 900, height: 1440, refreshRate: 60),
         ]
         display.apply(settings)
     }
